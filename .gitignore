@@ -1,0 +1,25 @@
+# Environment & Secrets
+.env
+.env.*
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Vector Store & Local Data
+data/vector_store/
+data/raw/
+*.lancedb
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
